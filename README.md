@@ -48,7 +48,7 @@ A multi-agent research system. It plans, lets you approve the plan, searches in 
 
 ## How I build
 
-| | |
+| Principle | In practice |
 |---|---|
 | **Eval first** | A gold set and a re-runnable `make eval` come before tuning. Ablations decide the pipeline; in ComplianceIQ they removed the reranker, because it measurably hurt. |
 | **Cite everything, or refuse** | Findings ship only with verbatim quotes that are checked against the source. If a claim can't be verified, the system abstains instead of guessing. |
