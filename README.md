@@ -5,6 +5,7 @@
 
 **AI-ML Engineer at [IRIS RegTech Solutions](https://irisregtech.com)** (Jul 2025 – present) · Mumbai, India.
 I own LLM systems end to end: retrieval, grounding, evaluation, latency, and deployment.
+🌐 **Portfolio: [ayush-tikone.vercel.app](https://ayush-tikone.vercel.app)**
 
 **Focus areas**
 - 🧭 **Agentic RAG & multi-agent systems:** LangGraph pipelines with human-in-the-loop checkpoints and bounded self-correction.
@@ -127,6 +128,7 @@ A financial QA chatbot covering **100+ question types**, built with Python and M
 
 ## Contact
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-ayush--tikone.vercel.app-7C6CFF?style=flat-square&logo=vercel&logoColor=white)](https://ayush-tikone.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ayushtikone19-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayushtikone19)
 [![Email](https://img.shields.io/badge/Email-tikoneayush%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:tikoneayush@gmail.com)
 
