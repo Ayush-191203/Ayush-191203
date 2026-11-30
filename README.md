@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
-  <img src="assets/banner-light.svg" alt="Ayush Tikone — AI Engineer, Agentic RAG & Document Intelligence" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner.svg" />
+  <img src="assets/banner.svg" alt="Ayush Tikone — AI Engineer, Agentic RAG & Document Intelligence" width="100%" />
 </picture>
 
 **AI-ML Engineer at [IRIS RegTech Solutions](https://irisregtech.com)** (Jul 2025 – present) · Mumbai, India.
