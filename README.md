@@ -125,15 +125,6 @@ A financial QA chatbot covering **100+ question types**, built with Python and M
 | **IDEs** | PyCharm · VS Code · Jupyter |
 </details>
 
-## Education & certifications
-
-**B.Tech, Computer Science & Engineering (AI & ML)**, Bharati Vidyapeeth Deemed to be University, Navi Mumbai · 2021 – 2025 · **CGPA 9.0 / 10**
-
-- 🎓 Gen-AI Certified Engineer in Natural Language Processing (Coursera)
-- 📊 Data Visualization (Forage · Tata Consultancy Services)
-- 🛰️ Geo-processing using Python (ISRO, IIRS Dehradun)
-- 🤝 Technical Team Member, Google Developer Student Clubs (Aug 2023 – May 2024): organized AI/ML workshops and meetups
-
 ## Contact
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ayushtikone19-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayushtikone19)
